@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/browseFragment"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Browse" />
+
+    <item
+        android:id="@+id/swapFragment"
+        android:icon="@android:drawable/ic_menu_share"
+        android:title="Swap" />
+
+    <item
+        android:id="@+id/designIdeasFragment"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Ideas" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Profile" />
+
+</menu>

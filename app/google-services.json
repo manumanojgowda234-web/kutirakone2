@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "371796528513",
+    "firebase_url": "https://kutira-kone-ab120-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "kutira-kone-ab120",
+    "storage_bucket": "kutira-kone-ab120.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371796528513:android:de64fcc1c6871341282c80",
+        "android_client_info": {
+          "package_name": "com.example.kutira_kone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7p8326Vj1xIy4z_i8r44WOl4NKjwBqnE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371796528513:android:6d67772c4b389070282c80",
+        "android_client_info": {
+          "package_name": "com.example.kutira_kone.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7p8326Vj1xIy4z_i8r44WOl4NKjwBqnE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Kutira-Kone</string>
+    <string name="tagline">Zero-Waste Fabric Exchange</string>
+    <string name="upload_scrap">Upload Scrap</string>
+    <string name="browse_map">Browse Map</string>
+    <string name="direct_swap">Direct Swap</string>
+    <string name="design_ideas">Design Ideas</string>
+    <string name="my_profile">My Profile</string>
+</resources>

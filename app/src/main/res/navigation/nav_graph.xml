@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.kutira_kone.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/browseFragment"
+        android:name="com.example.kutira_kone.browse.BrowseFragment"
+        android:label="Browse" />
+
+    <fragment
+        android:id="@+id/swapFragment"
+        android:name="com.example.kutira_kone.swap.SwapFragment"
+        android:label="Swap" />
+
+    <fragment
+        android:id="@+id/designIdeasFragment"
+        android:name="com.example.kutira_kone.ideas.DesignIdeasFragment"
+        android:label="Ideas" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.kutira_kone.profile.ProfileFragment"
+        android:label="Profile" />
+
+</navigation>
